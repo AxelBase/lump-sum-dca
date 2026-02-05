@@ -1,0 +1,76 @@
+/* src/app.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --brand-color: #1F3438;
+  --brand-light: #2a464b;
+  --brand-accent: #3de1bb; /* A soft mint accent for contrast */
+  --bg-subtle: #f0f4f4;
+  --white: #ffffff;
+  --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-subtle);
+  color: var(--brand-color);
+  overflow-x: hidden;
+  padding-bottom: 80px; /* Space for fixed footer */
+}
+
+/* Smooth Scrolling for Anchor Links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Bubbly Card Styling */
+.card {
+  border: none;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(31, 52, 56, 0.08);
+  transition: var(--transition-smooth);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(31, 52, 56, 0.12);
+}
+
+/* Input & Button Styling */
+.form-control, .form-select {
+  border-radius: 15px;
+  padding: 12px 20px;
+  border: 2px solid #e0eaea;
+  transition: var(--transition-smooth);
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--brand-accent);
+  box-shadow: 0 0 0 0.25rem rgba(61, 225, 187, 0.25);
+}
+
+.btn-primary {
+  background-color: var(--brand-color);
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-light);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(31, 52, 56, 0.3);
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.float-anim {
+  animation: float 4s ease-in-out infinite;
+}

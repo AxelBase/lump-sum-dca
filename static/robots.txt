@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lump-sum-dca.vercel.app/sitemap.xml
